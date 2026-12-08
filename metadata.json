@@ -1,0 +1,6 @@
+{
+  "name": "PubliForge",
+  "description": "Estudio profesional minimalista para creación y edición de campañas publicitarias, piezas gráficas, vídeo con línea de tiempo y webtoons verticales para redes sociales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

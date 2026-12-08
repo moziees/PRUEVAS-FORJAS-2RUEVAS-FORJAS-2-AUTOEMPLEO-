@@ -1,0 +1,8 @@
+{
+  "providers": [
+    {"name": "local-ollama", "kind": "ollama", "model": "llama3.2", "url": "http://localhost:11434"},
+    {"name": "claude", "kind": "anthropic", "model": "claude-sonnet-5-5", "key_env": "ANTHROPIC_API_KEY"},
+    {"name": "groq", "kind": "openai", "url": "https://api.groq.com/openai/v1", "model": "llama-3.3-70b-versatile", "key_env": "GROQ_API_KEY"},
+    {"name": "deepseek", "kind": "openai", "url": "https://api.deepseek.com", "model": "deepseek-chat", "key_env": "DEEPSEEK_API_KEY"}
+  ]
+}

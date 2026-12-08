@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  [data-ui-theme="forja-pro"] {
+    --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-sans: "DM Sans", system-ui, sans-serif;
+    --font-serif: "Playfair Display", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --ui-bg: #090a0d;
+    --ui-surface: #111318;
+    --ui-surface-2: #171a21;
+    --ui-border: #232732;
+    --ui-ink: #f2f3f5;
+    --ui-muted: #94a3b8;
+    --ui-accent: #eab308;
+    --ui-accent-ink: #090a0d;
+  }
+
+  [data-ui-theme="pastel-cozy"] {
+    --ui-bg: #fdf5f9;
+    --ui-surface: #ffffff;
+    --ui-surface-2: #fceaf4;
+    --ui-border: #ecc8de;
+    --ui-ink: #2c1629;
+    --ui-muted: #704967;
+    --ui-accent: #db2777;
+    --ui-accent-ink: #ffffff;
+  }
+
+  [data-ui-theme="neon-pop"] {
+    --ui-bg: #0f0722;
+    --ui-surface: #190e36;
+    --ui-surface-2: #24144d;
+    --ui-border: #48288a;
+    --ui-ink: #fdf4ff;
+    --ui-muted: #d8b4fe;
+    --ui-accent: #f472b6;
+    --ui-accent-ink: #130729;
+  }
+
+  [data-ui-theme="editorial-claro"] {
+    --ui-bg: #f6f1eb;
+    --ui-surface: #fffdfa;
+    --ui-surface-2: #eee7dd;
+    --ui-border: #dcd2c4;
+    --ui-ink: #1c1917;
+    --ui-muted: #655d55;
+    --ui-accent: #b45309;
+    --ui-accent-ink: #ffffff;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--ui-bg);
+    color: var(--ui-ink);
+  }
+
+  select option {
+    background-color: var(--ui-surface);
+    color: var(--ui-ink);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Precision studio scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ui-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ui-muted);
+}
+
+/* Precision range inputs */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 3px;
+  background: var(--ui-border);
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 9999px;
+  background: var(--ui-ink);
+  border: 1.5px solid var(--ui-bg);
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
